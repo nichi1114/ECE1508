@@ -1,0 +1,7 @@
+{
+    "raw_root": "./data/raw",
+    "processed_root": "./data/processed",
+    "sample_rate": 22050,
+    "n_mels": 80,
+    "extension": ".npz"
+}
